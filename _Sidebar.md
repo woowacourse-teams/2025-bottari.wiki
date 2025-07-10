@@ -21,3 +21,5 @@
 ## BE (Backend)
 - [Java Convention](https://github.com/woowacourse-teams/2025-bottari/wiki/%5BBE%5D-Java-Convention)
 - [버전 및 기술 스택 선정](https://github.com/woowacourse-teams/2025-bottari/wiki/%5BBE%5D-버전-및-기술-스택-선정)
+
+<br>
