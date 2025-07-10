@@ -20,3 +20,37 @@ Google Play에 제출되는 모든 앱에 대해 최신 또는 그에 준하는 
 이러한 Google Play의 정책에 기반하여 **Android SDK 35**를 선정하였습니다.
 - [최신 SDK를 타겟팅해야 하는 이유](https://developer.android.com/google/play/requirements/target-sdk?hl=ko#why-target)
 - [Google Play 앱의 대상 API 수준 요구사항](https://support.google.com/googleplay/android-developer/answer/11926878?hl=ko)
+
+---
+
+# 기술 스택
+## 아키텍쳐 패턴 - `MVVM`
+![image](https://github.com/user-attachments/assets/ad3b8c66-66b8-45c6-9ce1-8a6be0d5a7a2) <br>
+- 비즈니스 로직과 UI 로직을 명확히 분리할 수 있습니다.
+- 단방향 데이터 흐름을 구성하여 데이터 상태를 추적하고 오류 발생 가능성을 줄일 수 있습니다.
+- **AAC ViewModel**을 이용하면 생명 주기나 구성 변경에 쉽게 대응할 수 있습니다.
+
+## 네트워크 통신 - `Retrofit`
+- 선언형 인터페이스 기반으로 API를 정의하여 간결한 코드를 작성할 수 있습니다.
+- 강력한 커스텀 기능으로 다양한 상황에 유연하게 대처할 수 있습니다.
+- 코루틴과의 호환성이 뛰어나 비동기 처리를 직관적으로 구현할 수 있습니다.
+
+## 직렬화 및 역직렬화 - `kotlinx-serialization`
+- Default value, null-safety를 지원하는 등 코틀린에 친화적입니다.
+- Reflection을 사용하지 않아 다른 라이브러리에 비해 속도가 빠릅니다.
+- 어노테이션을 통해 직렬화 범위를 컴파일 타임에 제한할 수 있습니다.
+- Polymorphic serialization을 지원합니다.
+
+## 비동기 처리 - `Coroutine`
+- 비동기 작업을 직관적인 순차적 코드 형태로 작성할 수 있어 콜백 지옥을 해소할 수 있습니다.
+- 기존의 스레드보다 가볍기 때문에 시스템 자원에 부담을 주지 않습니다.
+- 구조화된 동시성을 활용하여 안정적인 비동기 처리 흐름을 구성할 수 있습니다.
+
+## 테스트
+### `JUnit5`, `kotest`
+- `JUnit5`는 다양한 어노테이션으로 효과적인 테스트 코드를 작성할 수 있습니다.
+- `kotest`는 `JUnit5`와 Kotlin DSL을 활용하여 직관적인 테스트 코드를 작성할 수 있습니다.
+
+### `Espresso`
+- 안정적인 환경에서 UI 테스트를 작성할 수 있습니다.
+- 다양한 상황을 테스트할 수 있습니다.
