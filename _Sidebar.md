@@ -1,4 +1,4 @@
-## 🧳 보따리
+# 🧳 보따리
 
 - [Home](https://github.com/woowacourse-teams/2025-bottari/wiki)
 
