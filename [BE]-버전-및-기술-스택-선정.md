@@ -34,6 +34,8 @@
   - Groovy/Kotlin DSL 기반으로 XML보다 작성과 관리가 쉬움  
 - Spring Boot BOM 자동 적용  
   - 관련 라이브러리들의 버전을 통일해, **버전 충돌 없이 안정적인 개발 환경 제공**
+- dependencies 항목은 기능 별로 그룹핑하고 내부에서는 configuration 순으로 작성
+  - 아직 버전을 명시하는 라이브러리를 추가하지 않았기 때문에 `Version Catalog` 방식은 고려하지 않음
 
 # MySQL
 
