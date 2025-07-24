@@ -42,6 +42,68 @@ foo.invoke()    // X
 bar?.invoke()   // O
 ```
 
+#### 수신 지정 람다# 📑 목차
+
+- [문법 및 스타일 규칙](#문법-및-스타일-규칙)
+  - [Custom Accessor vs Function](#custom-accessor-vs-function)
+  - [Lambda](#lambda)
+  - [파라미터 개행](#파라미터-개행)
+  - [if / when 문 스타일](#if--when-문-스타일)
+
+- [네이밍 규칙](#네이밍-규칙)
+  - [패키지명](#패키지명)
+  - [LiveData](#livedata)
+  - [함수 명명](#함수-명명)
+  - [Listener 명명](#listener-명명)
+
+- [아키텍처 관련](#아키텍처-관련)
+  - [ViewModel](#viewmodel)
+  - [Event](#event)
+  - [UseCase](#usecase)
+  - [Model Mapping](#model-mapping)
+
+<br>
+
+---
+
+## 문법 및 스타일 규칙
+
+### Custom Accessor vs Function
+
+- **Function**: 특정 **행동**을 수행할 때
+- **Custom Accessor**: 객체의 **상태나 값**을 가져올 때
+
+### Lambda
+
+- `invoke()`는 **nullable이 아닌 경우 생략** 가능
+
+```kotlin
+val foo: () -> Unit
+val bar: (() -> Unit)?
+
+foo()           // O
+foo.invoke()    // X
+bar?.invoke()   // O
+```
+
+- 람다 내부에서는 변수명을 명시한다.
+
+```kotlin
+bottaries.forEach { bottari -> .. }
+```
+
+#### 수신 객체 지정 람다
+
+- 중복되는 호출이 3줄 이상인 경우 수신 객체 지정 람다를 활용한다.
+
+```kotlin
+binding.rvBottari.apply {
+    adapter = ..
+    layoutManager = ..
+    addItemDecoration(..)
+}
+```
+
 ### 파라미터 개행
 
 - 생성자나 함수에서 **2개 이상의 파라미터**는 줄바꿈 처리
@@ -76,6 +138,24 @@ when (state) {
     }
 }
 ```
+
+### 메소드 호출 및 선언 순서
+
+- `onCreate()` 혹은 `onViewCreated()`에서는 다음과 같은 형식을 따른다.
+
+```kotlin
+override fun onViewCreated(
+    view: View,
+    savedInstanceState: Bundle?,
+) {
+    super.onViewCreated(view, savedInstanceState)
+    setupObserver()
+    setupUI()
+    setupListener()
+}
+
+```
+- 메소드는 호출되는 순서대로 선언한다.
 
 <br>
 
