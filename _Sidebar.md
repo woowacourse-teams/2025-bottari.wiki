@@ -16,6 +16,7 @@
 - [Resource Naming Convention](https://github.com/woowacourse-teams/2025-bottari/wiki/%5BAN%5D-Resource-Naming-Convention)
 - [버전 및 기술 스택 선정](https://github.com/woowacourse-teams/2025-bottari/wiki/%5BAN%5D-버전-및-기술-스택-선정)
 - [코드 리뷰 프로세스](https://github.com/woowacourse-teams/2025-bottari/wiki/%5BAN%5D-안드로이드-코드-리뷰-프로세스)
+- [테스트 전략](https://github.com/woowacourse-teams/2025-bottari/wiki/%5BAN%5D-테스트-전략)
 
 <br>
 
