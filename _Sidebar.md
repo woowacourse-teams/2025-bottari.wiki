@@ -22,6 +22,6 @@
 ## BE (Backend)
 - [Java Convention](https://github.com/woowacourse-teams/2025-bottari/wiki/%5BBE%5D-Java-Convention)
 - [버전 및 기술 스택 선정](https://github.com/woowacourse-teams/2025-bottari/wiki/%5BBE%5D-버전-및-기술-스택-선정)
-- [[개발 서버 배포 자동화 정리]]
+- [개발 서버 배포 자동화 파이프라인](https://github.com/woowacourse-teams/2025-bottari/wiki/%EA%B0%9C%EB%B0%9C-%EC%84%9C%EB%B2%84-%EB%B0%B0%ED%8F%AC-%EC%9E%90%EB%8F%99%ED%99%94-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8)
 
 <br>
