@@ -8,6 +8,7 @@
 - [팀 문화](https://github.com/woowacourse-teams/2025-bottari/wiki/%5B공통%5D-팀-문화)
 - [서비스 소개 및 사용자 시나리오](https://github.com/woowacourse-teams/2025-bottari/wiki/%5B공통%5D-서비스-소개-및-사용자-시나리오)
 - [Git Convention & 전략](https://github.com/woowacourse-teams/2025-bottari/wiki/%5B공통%5D-Git-Convention-&-전략)
+- [[3차 스프린트에서 구현할 핵심 기능 목록]]
 
 <br>
 
