@@ -81,3 +81,24 @@
 <img width="705" alt="image" src="https://github.com/user-attachments/assets/55fda918-1f15-490a-9b52-e6c3099aed2c" />
 
 - 문서, 사례, 커뮤니티가 가장 많아 생태계가 잘 구축되어 있어 문제 해결이 용이하다고 판단
+
+# Github Actions
+
+### 장점
+
+- GitHub에 내장되어 있어, 별도 설치나 연동 없이 즉시 사용 가능
+- GitHub 이벤트(push, PR 등)와 자연스럽게 연동됨
+- YAML 기반으로 설정이 직관적이고 간단
+- GitHub Marketplace를 통해 다양한 오픈소스 Action을 손쉽게 활용 가능
+
+### 단점
+
+- Jenkins처럼 복잡한 파이프라인 로직(동적 분기, 반복, 조건 흐름 제어 등)을 구현하기는 어려움
+- GitHub 외부 플랫폼(GitLab, Bitbucket 등)과의 연동은 제한적
+
+### 우리 팀 상황에 적합한 이유
+
+- 현재 GitHub를 SCM(소스 코드 저장소)으로 사용하고 있고, 다른 플랫폼으로 변경할 가능성이 낮음
+- Jenkins는 다양한 SCM 연동이 가능하지만, 우리 팀은 GitHub만 사용할 예정이므로 필요하지 않음
+- Jenkins는 자체 서버 구축과 유지 관리가 필요하지만, GitHub Actions는 별도 인프라 없이 사용 가능하여 설정 시간과 비용이 적게 듦
+- 무엇보다 복잡한 파이프라인을 설정할 계획이 없기 때문에, GitHub Actions의 기능만으로도 충분함
