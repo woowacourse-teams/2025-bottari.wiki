@@ -183,8 +183,8 @@ function checkCrashlyticsEmailAndSendToDiscord() {
       "title": "🚨 Firebase Crashlytics 경고",
       "description": "Crashlytics 알림이 전송되었습니다.",
       "fields": [
-        { "name": "📌 클래스 정보", "value": "com.bottari.bottari.SomeActivity" },
-        { "name": "📦 패키지 정보", "value": "주의: com.bottari.bottari.debug 1.0-dev에서 새로운 심각한 문제가" },
+        { "name": "📌 알람 정보", "value": "발생 빈도가 높아진 문제" },
+        { "name": "📦 패키지 정보", "value": "com.bottari.bottari.debug 1.0-dev" },
         { "name": "💥 예외 메시지", "value": "java.lang.NullPointerException: Attempt to invoke..." },
         { "name": "🔗 문제 링크", "value": "[Firebase Console에서 보기](https://console.firebase.google.com/...)" }
       ]
@@ -196,4 +196,5 @@ function checkCrashlyticsEmailAndSendToDiscord() {
 <br>
 
 ### 📸 Discord 알림 예시
-<img width="599" height="314" alt="image" src="https://github.com/user-attachments/assets/fbc496ee-d9bd-4dcd-8763-73260e688c0d" />
+<img width="399" height="298" alt="image" src="https://github.com/user-attachments/assets/85007ef4-bfb4-4f5e-b88a-702694b69784" />
+
