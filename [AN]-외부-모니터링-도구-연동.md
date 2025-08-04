@@ -39,32 +39,32 @@ sequenceDiagram
 const DISCORD_WEBHOOK_URL = 'https://discord.com/api/webhooks/...';
 
 function extractCrashInfoFromHtml(html) {
+  let alarmInfo = null;
   let packageInfo = null;
-  let classInfo = null;
   let exceptionMessage = null;
   let issueUrl = null;
 
   try {
-    packageInfo = extractTextBetween(html, /<h2[^>]*>(.*?)<\/h2>/);
-    if (!packageInfo) Logger.log("⚠️ 패키지 정보 추출 실패");
+    alarmInfo = extractTextBetween(html, /<h2[^>]*>(.*?)<\/h2>/);
+    if (!alarmInfo) Logger.log("⚠️ 알람 정보 추출 실패");
   } catch (e) {
     Logger.log(`❌ 패키지 정보 추출 중 오류: ${e.message}`);
   }
 
   try {
-    classInfo = extractTextBetween(html, /<tr[^>]*>\s*<td[^>]*>\s*<div[^>]*>(.*?)<\/div>/);
+    packageInfo = extractTextBetween(html, /<tr[^>]*>\s*<td[^>]*>\s*<div[^>]*>(.*?)<\/div>/);
 
-    if (!classInfo) {
-      Logger.log("⚠️ 클래스 정보 추출 실패");
+    if (!packageInfo) {
+      Logger.log("⚠️ 패키지 정보 추출 실패");
       return;
     }
 
-    const startIndex = classInfo.indexOf("com");
+    const startIndex = packageInfo.indexOf("com");
     if (startIndex == -1) return;
 
-    classInfo = classInfo.substring(startIndex);
+    packageInfo = packageInfo.substring(startIndex);
   } catch (e) {
-    Logger.log(`❌ 클래스 정보 추출 중 예외 발생: ${e.message}`);
+    Logger.log(`❌ 패키지 정보 추출 중 예외 발생: ${e.message}`);
   }
 
   try {
@@ -82,8 +82,8 @@ function extractCrashInfoFromHtml(html) {
   }
 
   return {
+    alarmInfo,
     packageInfo,
-    classInfo,
     exceptionMessage,
     issueUrl
   };
@@ -95,7 +95,10 @@ function extractTextBetween(html, regex) {
 }
 
 function extractHrefFromAnchor(html) {
-  const match = html.match(/<a [^>]*href="([^"]+)"[^>]*>문제 세부정보 보기<\/a>/);
+  let match = html.match(/<a [^>]*href="([^"]+)"[^>]*>문제 세부정보 보기<\/a>/);
+  if (match) return match[1];
+
+  match = html.match(/<a [^>]*href="([^"]+)"[^>]*>Crashlytics 대시보드 보기<\/a>/);
   return match ? match[1] : null;
 }
 
@@ -104,7 +107,7 @@ function stripHtml(html) {
 }
 
 function checkCrashlyticsEmailAndSendToDiscord() {
-  const threads = GmailApp.search('메일 검색 조건');
+  const threads = GmailApp.search('from:firebase-noreply@google.com subject:com.bottari.bottari newer_than:1d');
   Logger.log(`📬 스레드 개수: ${threads.length}`);
 
   let hookSentCount = 0;
@@ -119,8 +122,8 @@ function checkCrashlyticsEmailAndSendToDiscord() {
           const gmailLink = `https://mail.google.com/mail/u/0/#inbox/${messageId}`;
 
           const {
+            alarmInfo,
             packageInfo,
-            classInfo,
             exceptionMessage,
             issueUrl
           } = extractCrashInfoFromHtml(html);
@@ -135,7 +138,7 @@ function checkCrashlyticsEmailAndSendToDiscord() {
                 description: "Crashlytics 알림이 전송되었습니다.",
                 color: 0x58C0FF,
                 fields: [
-                  { name: "📌 클래스 정보", value: classInfo || "알 수 없음" },
+                  { name: "📌 알람 정보", value: alarmInfo || "알 수 없음" },
                   { name: "📦 패키지 정보", value: packageInfo || "알 수 없음" },
                   { name: "💥 예외 메시지", value: exceptionMessage || "알 수 없음" },
                   { name: "🔗 문제 링크", value: issueUrl ? `[Firebase Console에서 보기](${issueUrl})` : "링크 없음" }
