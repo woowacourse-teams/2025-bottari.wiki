@@ -17,40 +17,59 @@
 
 ## 3. Git 브랜치 전략
 
-### 3.1 브랜치명 규칙
+### 3.1. 브랜치 전략 구조
 
-| 브랜치명 | 설명 | 예시 |
-| --- | --- | --- |
-| `main` | 운영 환경 | `main` |
-| `develop` | 개발 환경<br>`main`에서 나와 `main`으로 **Squash & Merge** | `develop` |
-| `feat/#{이슈번호}-title` | 이슈 단위 기능 개발 브랜치<br>`develop`에서 나와 `develop`으로 **Merge Commit** | `feat/#12-create-bottari` |
-| `hotfix/#{이슈번호}-title` | 긴급 수정 브랜치<br>`develop`에서 나와 `develop`으로 **Merge Commit**<br>이후 바로 `main`에도 반영 | `hotfix/#12-create-bottari` |
+팀의 협업 효율성과 코드 안정성 확보를 위한 브랜치 전략
 
-<br>
+| 브랜치 | 역할 | 관리 원칙 |
+|--------|------|------------|
+| `main` | 운영 환경 배포 | - 배포 가능한 **안정된 코드**만 유지<br>- 직접 커밋 금지<br>- `develop` 브랜치에서만 머지 |
+| `develop` | 개발 통합 | - 모든 기능 브랜치의 **통합 코드**가 모이는 브랜치<br>- `feature/*` 브랜치에서 작업 후 머지 |
+| `feature/*` | 개별 기능 개발 (`ex: feature/login`) | - `develop`에서 분기<br>- **기능 단위**로 생성 및 작업 |
+| `hotfix/*` | 긴급 버그 수정 | - `main`에서 분기<br>- 수정 후 `main`과 `develop`에 동시 머지 |
 
-## 4. Git 브랜치 합병 전략
+### 3.2. 머지 전략
 
-- 기본 흐름
+브랜치 간 머지는 다음 기준을 따릅니다.
+
+| 브랜치 흐름 | 머지 방식 | 이유 |
+|-------------|-----------|------|
+| `feature/*` → `develop` | **Squash Merge** | - 여러 커밋을 하나의 **논리적 커밋**으로 통합<br>- `develop` 히스토리를 단순화하여 가독성 향상 |
+| `develop` → `main` | **Merge Commit** | - 전체 변경사항을 **하나의 머지 커밋**으로 기록<br>- 특정 릴리즈 기능을 쉽게 추적 |
+| `hotfix/*` → `main` | **Merge Commit** | - 긴급 패치 내용을 명확히 기록 |
+
+### 3.3. 일반적인 개발 흐름
+
+<img width="684" height="444" alt="image" src="https://github.com/user-attachments/assets/8af9a8ca-905e-416b-b570-95fb1385dfa0" />
+
+1. **기능 개발 브랜치 생성**
     ```bash
-    feat/#{이슈번호}-title → develop : Merge Commit
-    develop → main : Squash And Merge
+    git checkout develop
+    git pull
+    git checkout -b feature/#123-login
     ```
 
-- PR 보내기 전 `develop` 브랜치 기준으로 rebase 수행
-    ```bash
-    git fetch develop
-    git pull origin develop
-    git rebase develop
-    ```
-- PR merge 시 규칙
-    - **[feat → develop]** : `Merge Commit`
-    - **[develop → main]** : `Squash and Merge`
+2. **기능 개발 및 커밋**
+    - 여러 차례 커밋하며 기능 구현
 
-<br>
+3. **PR 생성 및 코드 리뷰**
+    - `feature/*` → `develop` 으로 PR 생성
+    - 코드 리뷰 후 **Squash Merge**
 
-## 5. Git 커밋 메시지 컨벤션
+4. **릴리즈 준비**
+    - 충분한 기능이 누적되면 `develop` → `main` 으로 PR 생성
+    - **Merge Commit** 방식으로 머지
+    - 커밋 메시지 예: `[BE] Release v1.0.0`
 
-### 5.1 타입 가이드
+5. **운영 배포 및 태그**
+    - `main` 브랜치 코드를 운영 환경에 배포
+    - 릴리즈 버전에 맞게 태그 추가 (`v1.0.1` 등)
+
+---
+
+## 4. Git 커밋 메시지 컨벤션
+
+### 4.1. 타입 가이드
 
 | 타입 | 설명 |
 | --- | --- |
@@ -70,7 +89,7 @@
 
 <br>
 
-### 5.2 Title 작성 규칙
+### 4.2. Title 작성 규칙
 
 ```bash
 feat: 작업 제목
@@ -85,7 +104,7 @@ feat: 작업 제목
 
 <br>
 
-### 5.3 Description 작성 규칙
+### 4.3. Description 작성 규칙
 
 ```bash
 feat: 로그인 화면 UI 구성
@@ -104,7 +123,7 @@ feat: 로그인 화면 UI 구성
 
 <br>
 
-## 6. 롤백 대응 전략
+## 5. 롤백 대응 전략
 
 문제가 되는 커밋은 `revert`를 사용해 롤백합니다.
 
