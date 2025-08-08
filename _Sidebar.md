@@ -19,6 +19,7 @@
 - [코드 리뷰 프로세스](https://github.com/woowacourse-teams/2025-bottari/wiki/%5BAN%5D-안드로이드-코드-리뷰-프로세스)
 - [테스트 전략](https://github.com/woowacourse-teams/2025-bottari/wiki/%5BAN%5D-테스트-전략)
 - [외부 모니터링 도구 연동](https://github.com/woowacourse-teams/2025-bottari/wiki/%5BAN%5D-외부-모니터링-도구-연동)
+- [로깅 전략](https://github.com/woowacourse-teams/2025-bottari/wiki/%5BAN%5D-Logging-Strategy)
 
 <br>
 
