@@ -33,5 +33,5 @@
 - [팀 보따리 변경 사항 실시간 반영 구현 검토](https://github.com/woowacourse-teams/2025-bottari/wiki/%ED%8C%80-%EB%B3%B4%EB%94%B0%EB%A6%AC-%EB%B3%80%EA%B2%BD-%EC%82%AC%ED%95%AD-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%B0%98%EC%98%81-%EA%B5%AC%ED%98%84-%EA%B2%80%ED%86%A0)
 - [로그 전략 및 로그 파일 저장 위치 관련 설정](https://github.com/woowacourse-teams/2025-bottari/wiki/%EB%A1%9C%EA%B7%B8-%EC%A0%84%EB%9E%B5-%EB%B0%8F-%EB%A1%9C%EA%B7%B8-%ED%8C%8C%EC%9D%BC-%EC%A0%80%EC%9E%A5-%EC%9C%84%EC%B9%98-%EA%B4%80%EB%A0%A8-%EC%84%A4%EC%A0%95)
 - [Table DROP 방지](https://github.com/woowacourse-teams/2025-bottari/wiki/Table-DROP-%EB%B0%A9%EC%A7%80)
-
+- [데이터베이스 데이터 별 삭제 전략](https://github.com/woowacourse-teams/2025-bottari/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B3%84-%EC%82%AD%EC%A0%9C-%EC%A0%84%EB%9E%B5)
 <br>
