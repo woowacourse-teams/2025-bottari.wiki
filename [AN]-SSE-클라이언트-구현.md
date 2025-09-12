@@ -554,6 +554,48 @@ UseCase의 `invoke()`를 호출하여 연결 요청을 하되, 이미 이벤트 
 ```
 마지막으로 ViewModel의 인스턴스가 제거될 때 SSE의 연결을 끊음으로써 불필요한 화면 갱신을 방지합니다. <br>
 
+## 시퀀스 다이어그램
+```mermaid
+sequenceDiagram
+  autonumber
+  actor UI as UI
+  participant VM as ViewModel
+  participant UCc as ConnectTeamEventUseCase
+  participant UCd as DisconnectTeamEventUseCase
+  participant Repo as EventRepository
+  participant RDS as EventRemoteDataSource
+  participant SSE as SSEClientImpl
+
+  rect rgba(230,245,255,0.6)
+    note over UI,VM: 초기화 및 연결
+    UI->>VM: init()
+    VM->>UCc: invoke(teamBottariId)
+    UCc->>Repo: connectEvent(teamBottariId)
+    Repo->>RDS: connectEvent(teamBottariId)
+    RDS->>SSE: connect(id)
+    SSE-->>RDS: Flow<EventState>
+    RDS-->>Repo: Flow<EventState>
+    Repo-->>VM: Flow<EventState>
+  end
+
+  rect rgba(240,255,240,0.6)
+    note over VM: 이벤트 수신 → 필터/디바운스 → 갱신
+    SSE-->>VM: EventState.OnEvent(data)
+    VM->>VM: filterIsInstance/map/debounce/onEach
+    VM->>VM: fetch...() 호출 (데이터 갱신)
+  end
+
+  rect rgba(255,240,240,0.6)
+    note over VM,SSE: 해제
+    UI->>VM: onCleared()
+    VM->>UCd: invoke()
+    UCd->>Repo: disconnectEvent()
+    Repo->>RDS: disconnectEvent()
+    RDS->>SSE: disconnect()
+    SSE-->>RDS: closed
+  end
+```
+
 # 추후 개선할 점
 현재 보따리에서는 특정 이벤트가 발생하면 해당 화면 구성에 필요한 API를 다시 호출하기 때문에 새로고침에 가깝습니다. <br>
 `EventData`에 저장된 데이터를 통해 직접 화면을 갱신하면 불필요한 API 호출을 하지 않을 수 있습니다. <br>
