@@ -20,6 +20,7 @@
 - [테스트 전략](https://github.com/woowacourse-teams/2025-bottari/wiki/%5BAN%5D-테스트-전략)
 - [외부 모니터링 도구 연동](https://github.com/woowacourse-teams/2025-bottari/wiki/%5BAN%5D-외부-모니터링-도구-연동)
 - [로깅 전략](https://github.com/woowacourse-teams/2025-bottari/wiki/%5BAN%5D-Logging-Strategy)
+- [SSE 클라이언트 구현](https://github.com/woowacourse-teams/2025-bottari/wiki/%5BAN%5D-SSE-%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8-%EA%B5%AC%ED%98%84)
 
 <br>
 
