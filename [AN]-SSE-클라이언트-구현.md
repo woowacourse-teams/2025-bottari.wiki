@@ -552,7 +552,7 @@ UseCase의 `invoke()`를 호출하여 연결 요청을 하되, 이미 이벤트 
         disconnectTeamEventUseCase()
     }
 ```
-마지막으로 ViewModel의 인스턴스가 제거될 때 SSE의 연결을 끊음으로써 불필요한 화면 갱신을 방지합니다. <br>
+마지막으로 ViewModel의 인스턴스가 제거될 때 SSE의 연결을 끊음으로써 메모리 누수를 방지합니다. <br>
 
 ## 시퀀스 다이어그램
 ```mermaid
