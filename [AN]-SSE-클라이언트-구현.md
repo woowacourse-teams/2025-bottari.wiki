@@ -154,7 +154,7 @@ class RealEventSource(
   }
 ```
 Retrofit을 통해 통신을 구현한 경험이 있다면 위의 코드를 쉽게 이해할 수 있습니다. <br>
-`Call` 객체를 생성하고, `enqueue` 메소드에 전달하여 이벤트 스트림을 구성합니다. <br>
+`Call` 객체를 생성하고, `enqueue` 메소드에 전달하여 이벤트 스트림 연결을 요청합니다. <br>
 
 ```kotlin
   override fun onResponse(call: Call, response: Response) {
