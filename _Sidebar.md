@@ -35,5 +35,5 @@
 - [로그 전략 및 로그 파일 저장 위치 관련 설정](https://github.com/woowacourse-teams/2025-bottari/wiki/%EB%A1%9C%EA%B7%B8-%EC%A0%84%EB%9E%B5-%EB%B0%8F-%EB%A1%9C%EA%B7%B8-%ED%8C%8C%EC%9D%BC-%EC%A0%80%EC%9E%A5-%EC%9C%84%EC%B9%98-%EA%B4%80%EB%A0%A8-%EC%84%A4%EC%A0%95)
 - [Table DROP 방지](https://github.com/woowacourse-teams/2025-bottari/wiki/Table-DROP-%EB%B0%A9%EC%A7%80)
 - [데이터베이스 데이터 별 삭제 전략](https://github.com/woowacourse-teams/2025-bottari/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B3%84-%EC%82%AD%EC%A0%9C-%EC%A0%84%EB%9E%B5)
-<br>
 - [서비스 주요 쿼리 성능 점검 및 인덱스 전략](https://github.com/woowacourse-teams/2025-bottari/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%A3%BC%EC%9A%94-%EC%BF%BC%EB%A6%AC-%EC%84%B1%EB%8A%A5-%EC%A0%90%EA%B2%80-%EB%B0%8F-%EC%9D%B8%EB%8D%B1%EC%8A%A4-%EC%A0%84%EB%9E%B5)
+<br>
