@@ -187,9 +187,10 @@
 
 둘 다 `XXXItem`, `TeamMember`의 변경에 대한 정보를 필요로 하지만, 필요로 하는 스키마가 다르므로 모든 화면에서 일관되게 사용할 수 있는 메시지 형식을 일반화하기 어렵다.
 
-![image.png](attachment:9d1e1fb1-77c8-44db-9dcc-5168e7c3f71b:image.png)
-
-![image.png](attachment:82c9d82c-2f60-47bc-9bd6-bcd9fba99fb9:image.png)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b1edd9c9-6e21-43b0-a5e7-c88f7656310e" width="30%" />
+  <img src="https://github.com/user-attachments/assets/1a253147-2ad4-455d-9679-d38b86c8d680" width="30%" />
+</p>
 
 이처럼 화면마다 요구하는 데이터가 달라 필요한 정보를 한 번에 모두 전달하려는 설계는 불필요한 데이터 전송과 서버와 화면간의 높은 결합도를 유발하며, 메시지를 단순하고 재사용하기 어렵게 만든다.
 
