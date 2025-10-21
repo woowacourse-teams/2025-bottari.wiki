@@ -41,5 +41,6 @@
 ### 트러블슈팅
 
 - [테스트 환경에서 발생한 DB 커넥션 고갈 이슈 정리](https://github.com/woowacourse-teams/2025-bottari/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-%EB%B0%9C%EC%83%9D%ED%95%9C-DB-%EC%BB%A4%EB%84%A5%EC%85%98-%EA%B3%A0%EA%B0%88-%EC%9D%B4%EC%8A%88-%EC%A0%95%EB%A6%AC)
+- [CI/CD - Docker Hub 장애 대응 및 GHCR Fallback](https://github.com/woowacourse-teams/2025-bottari/issues/625)
 
 <br>
