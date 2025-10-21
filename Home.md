@@ -1,6 +1,7 @@
 # 보따리
 
-<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/1807fcc1-0e69-41fa-8a4e-62357032fffa" />
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/1807fcc1-0e69-41fa-8a4e-62357032fffa" />
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/d18634b8-4f61-4bf5-b93a-6ebbbda24046" />
 
 ## 소개
 
