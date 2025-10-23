@@ -112,11 +112,8 @@
 
 | 구성 요소 | 역할 |
 | --- | --- |
-| **Spring ApplicationEventPublisher** | APP 서버 내부에서 도메인 이벤트 발행 |
-| **@TransactionalEventListener** | 트랜잭션 커밋 이후 이벤트 수신 및 Redis 발행 |
 | **Redis Pub/Sub** | APP ↔ SSE 서버 간 메시지 전달 브릿지 |
 | **SSE(Server-Sent Events)** | 클라이언트로의 단방향 실시간 통신 채널 |
-| **SseEmitter / SseSessions** | 사용자별 SSE 연결 관리 및 상태 추적 |
 | **Grafana / Tempo** | 이벤트 전파 트레이싱 및 모니터링 도구 |
 
 ---
