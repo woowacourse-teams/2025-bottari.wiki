@@ -39,6 +39,7 @@
 - [서비스 주요 쿼리 성능 점검 및 인덱스 전략](https://github.com/woowacourse-teams/2025-bottari/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%A3%BC%EC%9A%94-%EC%BF%BC%EB%A6%AC-%EC%84%B1%EB%8A%A5-%EC%A0%90%EA%B2%80-%EB%B0%8F-%EC%9D%B8%EB%8D%B1%EC%8A%A4-%EC%A0%84%EB%9E%B5)
 - [APP 서버 / SSE 서버 분리 설계 문서](https://github.com/woowacourse-teams/2025-bottari/wiki/APP-%EC%84%9C%EB%B2%84---SSE-%EC%84%9C%EB%B2%84-%EB%B6%84%EB%A6%AC-%EC%84%A4%EA%B3%84-%EB%AC%B8%EC%84%9C)
 - [Read Write DB 분리](https://github.com/woowacourse-teams/2025-bottari/wiki/Read---Write-DB-%EB%B6%84%EB%A6%AC)
+- [[부하테스트 과정 및 결과]]
 
 ### 트러블슈팅
 
