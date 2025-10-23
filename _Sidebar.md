@@ -37,7 +37,7 @@
 - [Table DROP 방지](https://github.com/woowacourse-teams/2025-bottari/wiki/Table-DROP-%EB%B0%A9%EC%A7%80)
 - [데이터베이스 데이터 별 삭제 전략](https://github.com/woowacourse-teams/2025-bottari/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B3%84-%EC%82%AD%EC%A0%9C-%EC%A0%84%EB%9E%B5)
 - [서비스 주요 쿼리 성능 점검 및 인덱스 전략](https://github.com/woowacourse-teams/2025-bottari/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%A3%BC%EC%9A%94-%EC%BF%BC%EB%A6%AC-%EC%84%B1%EB%8A%A5-%EC%A0%90%EA%B2%80-%EB%B0%8F-%EC%9D%B8%EB%8D%B1%EC%8A%A4-%EC%A0%84%EB%9E%B5)
-- [⚙️ APP 서버 / SSE 서버 분리 설계 문서](https://github.com/woowacourse-teams/2025-bottari/wiki/%E2%9A%99%EF%B8%8F-APP-%EC%84%9C%EB%B2%84---SSE-%EC%84%9C%EB%B2%84-%EB%B6%84%EB%A6%AC-%EC%84%A4%EA%B3%84-%EB%AC%B8%EC%84%9C)
+- [APP 서버 / SSE 서버 분리 설계 문서](https://github.com/woowacourse-teams/2025-bottari/wiki/%E2%9A%99%EF%B8%8F-APP-%EC%84%9C%EB%B2%84---SSE-%EC%84%9C%EB%B2%84-%EB%B6%84%EB%A6%AC-%EC%84%A4%EA%B3%84-%EB%AC%B8%EC%84%9C)
 
 ### 트러블슈팅
 
