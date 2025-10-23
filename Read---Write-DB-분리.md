@@ -38,7 +38,6 @@
 | **Replication Lag** | Primary 쓰기 후 Replica 반영까지 지연 발생 가능 |
 | **일관성 이슈** | 최신 데이터가 필요한 요청은 반드시 Primary에서 조회 |
 | **라우팅 로직 필요** | `@Transactional(readOnly = true)` 여부로 Primary/Replica 자동 분기 |
-| **Primary 단일 병목** | 여전히 쓰기 경로는 Primary에 집중되므로 Failover 설계 필요 |
 
 ---
 
@@ -50,19 +49,7 @@
 
 ---
 
-## 📊 모니터링 포인트
-
-- Replica 지연(`Seconds_Behind_Master`)
-- HikariCP 풀 사용률 (active / idle)
-- Primary 락 대기 시간 및 슬로우 쿼리
-- 장애 시 자동 Failover 동작 여부
-
----
-
 ## ✅ 정리
 
 > Read/Write 분리는 읽기 트래픽이 많은 서비스의 확장성과 가용성을 극대화하는 핵심 아키텍처 전략이다.
-> 
-> 
-> 다만, 일관성 관리와 Failover 설계를 함께 고려해야 안정적인 구조로 자리잡는다.
 >
