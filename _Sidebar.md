@@ -29,6 +29,7 @@
 - [버전 및 기술 스택 선정](https://github.com/woowacourse-teams/2025-bottari/wiki/%5BBE%5D-버전-및-기술-스택-선정)
 - [개발 서버 작업 내용 반영 방법](https://github.com/woowacourse-teams/2025-bottari/wiki/%EA%B0%9C%EB%B0%9C-%EC%84%9C%EB%B2%84-%EC%9E%91%EC%97%85-%EB%82%B4%EC%9A%A9-%EB%B0%98%EC%98%81-%EB%B0%A9%EB%B2%95)
 - [개발 서버 배포 자동화 파이프라인](https://github.com/woowacourse-teams/2025-bottari/wiki/%EA%B0%9C%EB%B0%9C-%EC%84%9C%EB%B2%84-%EB%B0%B0%ED%8F%AC-%EC%9E%90%EB%8F%99%ED%99%94-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8)
+- [무중단 배포 자동화 파이프라인 구축](https://github.com/woowacourse-teams/2025-bottari/wiki/%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC-%EC%9E%90%EB%8F%99%ED%99%94-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%EC%B6%95)
 - [운영 서버 인프라 아키텍처](https://github.com/woowacourse-teams/2025-bottari/wiki/%EC%9A%B4%EC%98%81-%EC%84%9C%EB%B2%84-%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 - [모니터링 도구 선택 이유](https://github.com/woowacourse-teams/2025-bottari/wiki/%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EB%8F%84%EA%B5%AC-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0)
 - [팀 보따리 변경 사항 실시간 반영 구현 검토](https://github.com/woowacourse-teams/2025-bottari/wiki/%ED%8C%80-%EB%B3%B4%EB%94%B0%EB%A6%AC-%EB%B3%80%EA%B2%BD-%EC%82%AC%ED%95%AD-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%B0%98%EC%98%81-%EA%B5%AC%ED%98%84-%EA%B2%80%ED%86%A0)
