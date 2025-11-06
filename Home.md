@@ -5,10 +5,10 @@
 
 ## 소개
 
-물품 누락으로 인한 시간·비용 낭비와 스트레스를 줄이고,  
+물품 누락으로 인한 시간, 비용 낭비와 스트레스를 줄이고,  
 개인 및 단체가 중요한 순간을 완벽하게 준비할 수 있도록 도움을 제공하는 서비스
 
-<img width="1000" height="1300" alt="image" src="https://github.com/user-attachments/assets/b4cafc0f-6484-4063-91b3-55cb31aed70b" />
+<img width="800" height="1000" alt="image" src="https://github.com/user-attachments/assets/b4cafc0f-6484-4063-91b3-55cb31aed70b" />
 
 ## 주요 기능
 
