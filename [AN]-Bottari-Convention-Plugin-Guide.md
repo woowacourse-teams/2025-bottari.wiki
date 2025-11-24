@@ -30,7 +30,7 @@ Convention Plugin의 목적은 다음과 같습니다.
 ## 2. Plugin Details
 
 ### 2.1. AndroidApplicationConventionPlugin
-✔ 역할
+**✔ 역할**  
 * compileSdk/minSdk/targetSdk 기본 설정
 * versionCode, versionName 자동 주입
 * debug/release buildTypes 정의 (minify 옵션 포함)
@@ -40,7 +40,7 @@ Convention Plugin의 목적은 다음과 같습니다.
 <br>
 
 ### 2.2. AndroidApplicationComposeConventionPlugin
-✔ 역할
+**✔ 역할**  
 * Compose build feature 자동 활성화
 * Compose BOM 및 핵심 라이브러리 추가 (material, ui-tooling 등)
 * Debug Tooling Preview 환경 구성
@@ -48,7 +48,7 @@ Convention Plugin의 목적은 다음과 같습니다.
 <br>
 
 ### 2.3. AndroidLibraryConventionPlugin
-✔ 역할  
+**✔ 역할**  
 Android 라이브러리 모듈에서 공통 설정을 제공:
 * compileSdk/minSdk/targetSdk 일관화
 * 라이브러리용 buildTypes 구성
@@ -58,7 +58,7 @@ Android 라이브러리 모듈에서 공통 설정을 제공:
 <br>
 
 ### 2.4. AndroidLibraryComposeConventionPlugin
-✔ 역할  
+**✔ 역할**  
 Compose UI가 포함된 라이브러리 모듈에서 필요한 설정을 자동 적용:
 * Compose build feature
 * Compose BOM 및 기본 의존성
@@ -68,7 +68,8 @@ Compose UI가 포함된 라이브러리 모듈에서 필요한 설정을 자동 
 
 ### 2.5. AndroidFeatureConventionPlugin
 Feature 모듈을 위한 조합형 플러그인입니다.  
-✔ 역할  
+
+**✔ 역할**  
 다음 플러그인을 한 번에 적용:
 * AndroidLibraryConventionPlugin
 * AndroidLibraryComposeConventionPlugin
@@ -81,7 +82,7 @@ Feature 모듈을 위한 조합형 플러그인입니다.
 <br>
 
 ### 2.6. AndroidHiltConventionPlugin
-✔ 역할
+**✔ 역할**  
 * Hilt 플러그인 자동 적용
 * KSP 적용 및 Hilt compiler 연결
 * Hilt core/runtime 의존성 자동 주입
@@ -90,7 +91,8 @@ Feature 모듈을 위한 조합형 플러그인입니다.
 
 ### 2.7. JvmKotlinConventionPlugin
 Android 비의존 모듈(domain 등)을 위한 JVM 설정 플러그인.  
-✔ 역할  
+
+**✔ 역할**  
 * kotlin-jvm, java-library 플러그인 자동 적용
 * JDK/Toolchain 통일
 * JVM Target 중앙 설정
@@ -100,24 +102,24 @@ Android 비의존 모듈(domain 등)을 위한 JVM 설정 플러그인.
 
 ---
 
-3. Benefits
-Convention Plugin을 적용하면 얻을 수 있는 효과는 다음과 같습니다.
-✔ 일관된 빌드 환경
+## 3. Benefits
+Convention Plugin을 적용하면 얻을 수 있는 효과는 다음과 같습니다.  
+**✔ 일관된 빌드 환경**
 
 모든 Android/Kotlin 컴파일 옵션을 하나의 구조에서 관리.
 
-✔ 모듈 설정 누락 방지
+**✔ 모듈 설정 누락 방지**
 
 각 모듈에서 빌드 옵션을 직접 관리할 필요 없음.
 
-✔ 코드 중복 감소
+**✔ 코드 중복 감소**
 
 build.gradle.kts 파일들이 50% 이상 간결해짐.
 
-✔ 유지보수성 향상
+**✔ 유지보수성 향상**
 
 SDK 버전, Compose 버전, Hilt 의존성이 모두 중앙에서 관리됨.
 
-✔ 모듈 증가에도 관리 비용 일정
+**✔ 모듈 증가에도 관리 비용 일정**
 
 프로젝트 구조가 커져도 설정 복잡도가 증가하지 않음.
