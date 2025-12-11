@@ -26,12 +26,6 @@ Bottari
  │   └─ core:local // Room·DataStore 등 로컬 저장 구현
  └─ feature
      ├─ feature:main       // 첫 진입 + 메인 NavHost
-     ├─ feature:main       // 첫 진입 + 메인 NavHost
-     ├─ feature:main       // 첫 진입 + 메인 NavHost
-     ├─ feature:main       // 첫 진입 + 메인 NavHost
-     ├─ feature:main       // 첫 진입 + 메인 NavHost
-     ├─ feature:main       // 첫 진입 + 메인 NavHost
-     ├─ feature:main       // 첫 진입 + 메인 NavHost
      └─ ... (기능별 추가)
 ```
 
