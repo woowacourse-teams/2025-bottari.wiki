@@ -220,6 +220,12 @@
   <img src="https://github.com/user-attachments/assets/1a253147-2ad4-455d-9679-d38b86c8d680" width="30%" />
 </p>
 
+
+<p align="center">
+  <img width="80%" alt="image" src="https://github.com/user-attachments/assets/a137d432-c681-4118-8f67-e684de02ec41" />
+</p>
+
+
 이처럼 화면마다 요구하는 데이터가 달라 필요한 정보를 한 번에 모두 전달하려는 설계는 불필요한 데이터 전송과 서버와 화면간의 높은 결합도를 유발하며, 메시지를 단순하고 재사용하기 어렵게 만든다.
 
 ---
